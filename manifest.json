@@ -1,0 +1,23 @@
+{
+  "name": "Неделя — планер и бюджет",
+  "short_name": "Неделя",
+  "description": "Бюджет, планирование и события по датам",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EEE9C1",
+  "theme_color": "#3A230A",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"icon-512-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ],
+  "shortcuts": [
+    {"name":"Добавить расход","short_name":"Расход","url":"./index.html?add=exp","icons":[{"src":"icon-192.png","sizes":"192x192"}]},
+    {"name":"Добавить доход","short_name":"Доход","url":"./index.html?add=inc","icons":[{"src":"icon-192.png","sizes":"192x192"}]},
+    {"name":"Новая задача","short_name":"Задача","url":"./index.html?add=task","icons":[{"src":"icon-192.png","sizes":"192x192"}]},
+    {"name":"Новое событие","short_name":"Событие","url":"./index.html?add=event","icons":[{"src":"icon-192.png","sizes":"192x192"}]}
+  ]
+}
